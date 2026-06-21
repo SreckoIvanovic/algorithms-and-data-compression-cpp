@@ -1,0 +1,1 @@
+Algorithms turn input data into useful, verifiable results.

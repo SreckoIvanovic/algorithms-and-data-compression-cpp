@@ -1,0 +1,11 @@
+/build/
+/.vs/
+/out.txt
+/out.bin
+/out_d.bin
+/out_e.txt
+/out_d.txt
+*.exe
+*.obj
+*.pdb
+*.user
